@@ -1,0 +1,10 @@
+# Variables de entorno reales (nunca subir a Git)
+.env
+.env.local
+.env.*.local
+
+# Editores y Sistema Operativo
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,13 @@
+# Binarios compilados
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+/bin/
+/tmp/
+
+# Archivos de pruebas y dependencias
+*.test
+*.out
+vendor/

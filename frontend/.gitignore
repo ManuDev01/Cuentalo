@@ -1,0 +1,10 @@
+# Dependencias y builds web
+node_modules/
+dist/
+dist-ssr/
+
+# Compilaciones nativas de Capacitor (Android / iOS)
+android/app/build/
+android/.gradle/
+android/local.properties
+ios/App/Pods/
